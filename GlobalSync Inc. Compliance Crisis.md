@@ -65,7 +65,16 @@ The classifications are preliminary and require further investigation to establi
 
 The ratings show preliminary exposure from unverified allegations, not proof of wrongdoing.
 
-### Risk Ratings
+### Risk Assessment Matrix
+
+| Likelihood ↓ / Impact → | 1 Insignificant | 2 Minor | 3 Moderate | 4 Major | 5 Catastrophic |
+|-------------------------|----------------|---------|-----------|--------|---------------|
+| **5 Almost Certain** | 5 | 10 | 15 | **C = 20** | 25 |
+| **4 Likely** | 4 | 8 | 12 | 16 | **A, B = 20** |
+| **3 Possible** | 3 | 6 | 9 | **D = 12** | 15 |
+| **2 Unlikely** | 2 | 4 | 6 | 8 | 10 |
+| **1 Rare** | 1 | 2 | 3 | 4 | 5 |
+
 
 | Allegation | Likelihood (L) | Impact (I) | Score | Rating |
 |------------|---------------|------------|--------|---------|
